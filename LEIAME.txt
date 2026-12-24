@@ -14,7 +14,7 @@
                        FIRE EMBLEM: A ESPADA ARDENTE
                         Fire Emblem: The Blazing Blade
                     tradução para o português do Brasil
-                              versão 0.9.15
+                              versão 0.9.16
                          24 de dezembro de 2026
 
 ================================================================================
@@ -96,7 +96,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem (USA, Australia) [PT-BR v0.9.15] (Setor 16).bps
+  Arquivo: Fire Emblem (USA, Australia) [PT-BR v0.9.16] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -107,8 +107,8 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 33.554.432 bytes
-      CRC32   : 5C4C138E
-      SHA-1   : fce1419397477b9966c38c38172a893200a69812
+      CRC32   : 92902D32
+      SHA-1   : 15de2ed2d682c05674b29174075b11c69f68dea6
 
   Abra a ROM no emulador. A tela-título deve mostrar "A Espada Ardente" e,
   embaixo, "Tradução: Setor 16".
@@ -259,7 +259,7 @@
  10. HISTÓRICO DE VERSÕES
 ================================================================================
 
-  v0.9.15 (24/12/2026)
+  v0.9.16 (24/12/2026)
     - Primeira versão. Todo o texto e os gráficos com texto em português;
       fonte com acentos.
 
