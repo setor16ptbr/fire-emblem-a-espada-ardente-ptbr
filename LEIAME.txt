@@ -182,16 +182,17 @@
  6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
 ================================================================================
 
-  - O jogo ainda não foi zerado com a tradução;
-    todos os capítulos foram abertos em emulador.
+  - O jogo ainda não foi zerado do começo ao fim com a tradução, e as funções
+    locais da Arena Link não foram testadas por completo: falta a batalha
+    por cabo entre dois aparelhos.
   - Não foi testada em console real nem em flashcart. A ROM traduzida tem
     32 MB, o tamanho máximo de um cartucho de Game Boy Advance.
-  - A batalha por cabo da Arena Link foi traduzida, mas não testada entre
-    dois aparelhos.
   - Quem já abriu a Arena Link na versão americana continua com os nomes das
     equipes de fábrica em inglês, porque eles ficam gravados no save.
 
-  Achou um erro, um texto cortado ou um travamento? Mande:
+  Qualquer bug, texto cortado ou travamento, é só avisar em
+  https://github.com/setor16ptbr/fire-emblem-a-espada-ardente-ptbr/issues
+  e contar:
     - onde estava e o que fez antes;
     - se puder, um print e o save (.sav) ou o estado salvo do emulador.
 

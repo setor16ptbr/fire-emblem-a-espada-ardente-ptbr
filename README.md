@@ -13,6 +13,8 @@ sem uso, dentro da ROM americana, e voltou ao lugar com o nome em português.
 
 **[Baixar a versão mais recente (Releases)](../../releases/latest)**
 
+> **Aviso:** O jogo ainda não foi zerado do começo ao fim com a tradução, e as funções locais da Arena Link não foram testadas por completo: falta a batalha por cabo entre dois aparelhos. Qualquer bug, é só avisar: [abra uma issue](../../issues).
+
 O pacote traz o patch em BPS, o `LEIAME.txt` com todas as instruções e alguns
 prints. Nenhum arquivo do jogo é distribuído: você aplica o patch na sua própria
 ROM americana.
@@ -73,7 +75,8 @@ A tradução foi feita com ajuda de IA, sob direção e revisão humana:
 - **Direção e revisão humana (Epion, Setor 16):** decisões de nomes, tom e
   tratamento, correções no texto e testes jogando.
 
-O jogo ainda não foi zerado com a tradução; todos os capítulos foram abertos em emulador. Achou um erro? [Abra uma issue](../../issues) dizendo onde foi e, se
+Todos os capítulos abriram em emulador. Qualquer bug, é só avisar:
+[abra uma issue](../../issues) dizendo onde foi e, se
 puder, com um print.
 
 ## Créditos
@@ -100,5 +103,5 @@ unused in the American ROM, is back on the title screen with the Portuguese name
 American scripts; the in-game graphics were redone in Portuguese. Download the BPS
 patch from [Releases](../../releases/latest) and apply it to the clean American ROM
 *Fire Emblem (USA, Australia)* (CRC32 `2A524221`). Made with AI assistance (Muse,
-Claude and Gemini) under human direction and review. The game has not been beaten with the patch yet; every chapter was opened in an emulator. No game data is
+Claude and Gemini) under human direction and review. The game has not been beaten from start to finish with the patch yet, and the local Link Arena features have not been fully tested (link cable battles between two consoles are still untested). No game data is
 included.
