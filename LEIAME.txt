@@ -1,0 +1,277 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                                NOVA LÂMINA
+                      Fire Emblem: The Blazing Blade
+                    tradução para o português do Brasil
+                              versão 0.9.14
+                         24 de dezembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Fire Emblem (no Japão, Fire Emblem: Rekka no Ken,
+                    烈火の剣; hoje chamado de "The Blazing Blade")
+  Plataforma ...... Game Boy Advance
+  Produção ........ Intelligent Systems; publicado pela Nintendo (2003)
+  Gênero .......... RPG tático
+  Versão base ..... Fire Emblem (USA, Australia)
+
+  Vinte anos antes de A Espada do Selo, o marquês de Pherae desaparece. O
+  filho dele, Eliwood, sai à procura do pai com o amigo Hector e com Lyn,
+  espadachim das planícies de Sacae, e encontra a Presa Negra pelo caminho.
+
+  Foi o primeiro Fire Emblem lançado fora do Japão. A história antecede a
+  de A Espada do Selo, que também tem tradução do Setor 16.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo está em português, 4.926 mensagens:
+
+    - os modos da Lyn, do Eliwood e do Hector, com os capítulos
+      secundários, as conversas de apoio e os finais dos personagens;
+    - tutoriais, menus, itens, armas, magias, classes, descrições, janelas
+      de ajuda (botão R) e mensagens de batalha;
+    - os gráficos com texto: tela-título, menus, títulos de capítulo,
+      faixas de turno, status, preparação, batalha (PRE, DAN, Novo nível!),
+      apoios, Sala de Som, Arena Link, resultado, fim de jogo e as legendas
+      da abertura.
+
+  A fonte do jogo ganhou acentos e cedilha, também em maiúsculas.
+
+  A tradução é nova, feita do zero, sobre a versão americana. O texto
+  foi conferido contra o roteiro japonês e o inglês; o que só existe na
+  versão americana veio do inglês. Nenhum texto, fonte ou gráfico de
+  traduções anteriores foi usado.
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  A ROM americana original, sem nenhum patch:
+
+    Fire Emblem (USA, Australia)
+    Arquivo .gba, 16.777.216 bytes (16 MiB)
+      CRC32 : 2A524221
+      MD5   : f1a1b9742fcd467a531dd4314c4e7d19
+      SHA-1 : c735fdbb9e8abe19e0c6a44708df19acc962e204
+
+  Confira o seu arquivo antes de aplicar (por exemplo, no site
+  https://www.romhacking.net/hash/ ou com qualquer programa de checksum). Se
+  o CRC32 for outro, o patch não vai funcionar.
+
+  As ROMs europeia e japonesa NÃO servem. Se a ROM estiver em .zip ou .7z,
+  extraia o .gba antes.
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  Arquivo: Fire Emblem (USA, Australia) [PT-BR v0.9.14] (Setor 16).bps
+
+    - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+      Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
+      em "Apply patch". O site baixa a ROM traduzida.
+    - Flips (Floating IPS), em qualquer sistema: "Apply Patch", escolha o
+      .bps, a ROM original e onde salvar a traduzida.
+
+  Depois de aplicar, a ROM traduzida deve ter:
+
+      Tamanho : 33.554.432 bytes
+      CRC32   : E241892E
+      SHA-1   : 4aafa72343493bb3abe03b24b6fe20b1223fdefe
+
+  Abra a ROM no emulador. A tela-título deve mostrar "Aperte START" e,
+  embaixo, "Tradução: Setor 16".
+
+  Saves: um save (.sav) da versão americana abriu na traduzida no teste em
+  emulador. Guarde uma cópia do seu antes. Estados salvos do emulador, feitos
+  em outra ROM, não servem.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  5.1 Regras gerais
+
+    - O japonês decide os fatos: quem fez, quando, quantos anos tem. Onde o
+      inglês mudou a informação, vale o japonês. A forma da fala, o humor e
+      a imagem seguem também o inglês, quando ele não contradiz o original.
+    - Nomes de personagens e de lugares seguem a grafia ocidental da série.
+    - A pontuação solta do japonês ("!!", "??", reticências em toda frase)
+      virou reação ou frase em português.
+
+  5.2 Onde o japonês muda a história em relação ao inglês
+
+    - Madelyn fugiu há 16 anos, e Lyn tem 15. O inglês diz 19 e 18.
+    - No final dele, Heath vai para Etruria. O inglês diz Ilia.
+    - Os títulos de capítulo vêm do japonês.
+
+  5.3 Termos centrais
+
+    黒い牙 ................ Presa Negra
+    竜の門 ................ Portão do Dragão
+    人竜戦役 .............. Guerra dos Dragões
+    八神将 / 神将器 ........ Oito Generais Divinos / Armas Divinas
+    理 (magia) ............ Natureza, no trio Natureza / Luz / Trevas
+    エーギル .............. aegir, como no japonês (em inglês, quintessence)
+    ゲル .................. ger, a tenda da Lyn, explicado no prólogo
+
+    As armas que existem no Fire Emblem Heroes, o único jogo da série com
+    tradução oficial em português do Brasil, seguem o nome dele, abreviado
+    quando não cabe: Findaginete, A. argêntea.
+
+  5.4 Tratamentos
+
+    〜様 .................. Senhor; Senhora ou Senhorita, conforme a dama
+    〜殿 .................. Senhor; "nobre estrategista" para o jogador, sem
+                            presumir gênero
+    〜卿 .................. Lorde
+    姫 .................... Princesa
+    父上 / 母上 / 兄上 ...... Pai / Mãe / Irmão
+    閣下 .................. Excelência
+    先生 .................. Mestre Athos, Mestre Pent
+
+  5.5 Siglas e menus
+
+    A tela é pequena e várias palavras precisaram de abreviação: PV (pontos
+    de vida), For, Mag, Hab, Vel, Sor, Def, Res, Fís, Mov, Prec, Esq, Crít,
+    Atq, VA (velocidade de ataque), Nv. Na tela de batalha: PRE, DAN e CRT.
+    São as mesmas de A Espada do Selo. Nomes de item longos também são
+    abreviados: "Esp. ferro", "Mach. ferro".
+
+  5.6 O que fica como no original
+
+    - O logo FIRE EMBLEM, os cargos dos créditos finais e os nomes de lugar
+      escritos no mapa-múndi.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - O jogo ainda não foi zerado com a tradução;
+    todos os capítulos foram abertos em emulador.
+  - Não foi testada em console real nem em flashcart. A ROM traduzida tem
+    32 MB, o tamanho máximo de um cartucho de Game Boy Advance.
+  - A batalha por cabo da Arena Link foi traduzida, mas não testada entre
+    dois aparelhos.
+  - Quem já abriu a Arena Link na versão americana continua com os nomes das
+    equipes de fábrica em inglês, porque eles ficam gravados no save.
+
+  Achou um erro, um texto cortado ou um travamento? Mande:
+    - onde estava e o que fez antes;
+    - se puder, um print e o save (.sav) ou o estado salvo do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  - O texto do jogo fica comprimido (Huffman) numa tabela de 4.926
+    mensagens. Ele foi extraído, traduzido e comprimido de novo com o mesmo
+    esquema.
+  - A ROM passou de 16 para 32 MB para caber texto e gráficos novos. O
+    conteúdo novo ocupa menos de 1 MB.
+  - Os acentos usam códigos livres da tabela de caracteres, com letras
+    novas nas fontes.
+  - Um programa confere a largura de cada linha contra o espaço da tela em
+    que ela aparece.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de modelos de IA, sob direção e revisão
+  humana. A divisão de trabalho foi esta:
+
+  Muse
+    - Preparação dos roteiros, primeira versão da tradução, em lotes, e
+      primeira revisão contra o japonês.
+
+  Claude (Anthropic)
+    - Releitura e reescrita do texto com japonês, inglês e português lado a
+      lado.
+    - Ferramentas, montagem do patch, testes em emulador e gráficos montados
+      com as letras originais do jogo.
+
+  Gemini
+    - Quatro letreiros: "RESULTADO", os dois "Novo nível!" e "Modo de Jogo",
+      gerados a partir do gráfico original e convertidos para o jogo.
+
+  Direção e revisão humana (Epion, Setor 16)
+    - Decisões de nomes, tom e tratamento, correções no texto e testes
+      jogando.
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Epion ........ tradução, direção do projeto, revisão, decisões de
+                   nomes e testes
+
+  REFERÊNCIAS
+
+    7ucina ....... decompilação da versão americana (fireemblem7u)
+    MokhaLeee .... decompilação da versão japonesa (FireEmblem7J)
+                   Usadas para entender o jogo e consultar o roteiro
+                   japonês. O patch não usa código delas.
+
+  AGRADECIMENTOS
+
+    Intelligent Systems e Nintendo ............. pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v0.9.14 (24/12/2026)
+    - Primeira versão. Todo o texto e os gráficos com texto em português;
+      fonte com acentos.
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a
+  Nintendo ou a Intelligent Systems. Fire Emblem e todo o conteúdo do jogo
+  pertencem aos seus donos.
+
+  Este pacote contém só o patch: nenhum arquivo do jogo. Não pedimos nem
+  distribuímos ROMs. Use o patch com um cartucho que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
