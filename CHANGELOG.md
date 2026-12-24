@@ -1,6 +1,6 @@
 # Histórico de versões
 
-## v0.9.14 (24/12/2026)
+## v0.9.15 (24/12/2026)
 
 - Primeira versão.
 - Todo o texto do jogo em português: os modos da Lyn, do Eliwood e do Hector,

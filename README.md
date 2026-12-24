@@ -1,10 +1,15 @@
-![Nova Lâmina · Fire Emblem: The Blazing Blade · Tradução PT-BR · Setor 16](docs/img/capa.png)
+![Fire Emblem: A Espada Ardente · Tradução PT-BR · Setor 16](docs/img/capa.png)
 
-# Fire Emblem: The Blazing Blade (PT-BR): Nova Lâmina
+# Fire Emblem: A Espada Ardente (PT-BR)
 
 Tradução de **Fire Emblem** (Game Boy Advance, Nintendo e Intelligent Systems,
 2003), o sétimo da série, conhecido como **The Blazing Blade** (*Rekka no Ken*),
-para o português do Brasil. Feita pelo **Setor 16**, com o nome de **Nova Lâmina**.
+para o português do Brasil. Feita pelo **Setor 16**.
+
+No Japão o jogo tem o subtítulo 烈火の剣 (*Rekka no Ken*), que se perdeu quando ele se
+tornou o primeiro Fire Emblem lançado no Ocidente. **A Espada Ardente** traz esse nome de
+volta. A plaquinha da tela-título é a da versão japonesa: o desenho continuava guardado,
+sem uso, dentro da ROM americana, e voltou ao lugar com o nome em português.
 
 **[Baixar a versão mais recente (Releases)](../../releases/latest)**
 
@@ -47,7 +52,7 @@ Você precisa da ROM americana **Fire Emblem (USA, Australia)**, sem nenhum patc
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 16.777.216 bytes) | `2A524221` | `c735fdbb9e8abe19e0c6a44708df19acc962e204` |
-| Traduzida v0.9.14 (33.554.432 bytes) | `E241892E` | `4aafa72343493bb3abe03b24b6fe20b1223fdefe` |
+| Traduzida v0.9.15 (33.554.432 bytes) | `5C4C138E` | `fce1419397477b9966c38c38172a893200a69812` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. As ROMs europeia e japonesa **não** servem. O passo a
@@ -62,8 +67,9 @@ A tradução foi feita com ajuda de IA, sob direção e revisão humana:
 - **Claude (Anthropic):** releitura e reescrita do texto com japonês, inglês e
   português lado a lado; ferramentas, montagem do patch e testes em emulador;
   gráficos montados com as letras originais do jogo.
-- **Gemini:** quatro letreiros ("RESULTADO", os dois "Novo nível!" e "Modo de
-  Jogo"), gerados a partir do gráfico original e convertidos para o jogo.
+- **Gemini:** cinco letreiros ("RESULTADO", os dois "Novo nível!", "Modo de Jogo" e as
+  letras da plaquinha do título), gerados a partir do gráfico original e convertidos
+  para o jogo.
 - **Direção e revisão humana (Epion, Setor 16):** decisões de nomes, tom e
   tratamento, correções no texto e testes jogando.
 
@@ -89,7 +95,8 @@ relação com eles.
 ### English
 
 Brazilian Portuguese translation of *Fire Emblem: The Blazing Blade* (Game Boy
-Advance) by Setor 16. The text was checked against both the Japanese and the
+Advance) by Setor 16, released as *A Espada Ardente*. The Japanese title plaque, left
+unused in the American ROM, is back on the title screen with the Portuguese name. The text was checked against both the Japanese and the
 American scripts; the in-game graphics were redone in Portuguese. Download the BPS
 patch from [Releases](../../releases/latest) and apply it to the clean American ROM
 *Fire Emblem (USA, Australia)* (CRC32 `2A524221`). Made with AI assistance (Muse,
