@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v0.9.18 (25/12/2026)
+
+- A vírgula e o ponto e vírgula dos menus e dos finais dos personagens ganharam
+  cauda. Antes pareciam ponto e dois-pontos.
+- 16 falas em que o personagem falava da pessoa como se ela não estivesse ali
+  agora se dirigem a ela.
+
 ## v0.9.17 (25/12/2026)
 
 44 mensagens revisadas.

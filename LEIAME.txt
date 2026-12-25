@@ -14,7 +14,7 @@
                        FIRE EMBLEM: A ESPADA ARDENTE
                         Fire Emblem: The Blazing Blade
                     tradução para o português do Brasil
-                              versão 0.9.17
+                              versão 0.9.18
                          25 de dezembro de 2026
 
 ================================================================================
@@ -96,7 +96,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem (USA, Australia) [PT-BR v0.9.17] (Setor 16).bps
+  Arquivo: Fire Emblem (USA, Australia) [PT-BR v0.9.18] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -107,8 +107,8 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 33.554.432 bytes
-      CRC32   : 23743F49
-      SHA-1   : 39f35232b4b486acdb587d4f4b295967721580b2
+      CRC32   : 043223D0
+      SHA-1   : 8afec71fa2eb6039d6670a0c319b73980af9820b
 
   Abra a ROM no emulador. A tela-título deve mostrar "A Espada Ardente" e,
   embaixo, "Tradução: Setor 16".
@@ -259,6 +259,12 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v0.9.18 (25/12/2026)
+    - A vírgula e o ponto e vírgula dos menus e dos finais dos personagens
+      ganharam cauda. Antes pareciam ponto e dois-pontos.
+    - 16 falas em que o personagem falava da pessoa como se ela não
+      estivesse ali agora se dirigem a ela.
 
   v0.9.17 (25/12/2026)
     - Guinivere agora chama Zephiel de "irmãozão": ele é o mais velho.
