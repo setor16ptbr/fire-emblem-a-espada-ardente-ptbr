@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## v0.9.17 (25/12/2026)
+
+44 mensagens revisadas.
+
+- Guinivere agora chama Zephiel de "irmãozão": ele é o mais velho.
+- Corrigidas pausas que apareciam como pontos soltos nas cenas de Zephiel e
+  Guinivere.
+- Falas reescritas para ficar mais claras e naturais, entre elas as de Athos,
+  Hector, Bartre, Legault e Wallace.
+- "Enfermeira" virou "curandeira".
+- Menos reticências onde o japonês não pede.
+
 ## v0.9.16 (24/12/2026)
 
 - Primeira versão.
