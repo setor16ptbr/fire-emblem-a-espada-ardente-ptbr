@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## v0.9.19 (26/12/2026)
+
+- Nomes iguais aos das outras traduções de Fire Emblem do Setor 16: "Dragão
+  Ígneo" na classe e no objetivo (abreviado onde não cabe), "Muro Frágil" para o
+  muro que pode ser quebrado e "Civil" para os moradores.
+- "Mamkute" virou "Manakete" no texto de um item, e "cavaleira de pégaso" virou
+  "cavaleira pégaso" em duas falas.
+
 ## v0.9.18 (25/12/2026)
 
 - A vírgula e o ponto e vírgula dos menus e dos finais dos personagens ganharam
