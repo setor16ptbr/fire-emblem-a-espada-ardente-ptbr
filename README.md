@@ -24,8 +24,9 @@ ROM americana.
 - Todo o texto do jogo, 4.926 mensagens: os modos da Lyn, do Eliwood e do Hector,
   conversas de apoio, finais, tutoriais, menus, itens, armas, classes, descrições,
   janelas de ajuda e mensagens de batalha.
-- O texto foi conferido contra o japonês e o inglês. O japonês decide os fatos; o
-  tom das falas acompanha as duas versões.
+- O texto foi comparado com o japonês e o inglês; o que só existe na versão
+  americana veio do inglês. O japonês decide os fatos; o tom das falas acompanha as
+  duas versões.
 - Gráficos com texto: tela-título, menus, títulos de capítulo, faixas de turno,
   status, preparação, batalha, apoios, Sala de Som, Arena Link, resultado, fim de
   jogo e as legendas da abertura.
@@ -54,7 +55,7 @@ Você precisa da ROM americana **Fire Emblem (USA, Australia)**, sem nenhum patc
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 16.777.216 bytes) | `2A524221` | `c735fdbb9e8abe19e0c6a44708df19acc962e204` |
-| Traduzida v0.9.19 (33.554.432 bytes) | `8737FEBF` | `6f9f71ea84cc7fd81a926eb0fe6cd8c1ea0e6c7c` |
+| Traduzida v0.9.20 (33.554.432 bytes) | `21956280` | `7af2fb1ede14289fbad4e59a06f6ddce693ee349` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. As ROMs europeia e japonesa **não** servem. O passo a
@@ -75,7 +76,8 @@ A tradução foi feita com ajuda de IA, sob direção e revisão humana:
 - **Direção e revisão humana (Epion, Setor 16):** decisões de nomes, tom e
   tratamento, correções no texto e testes jogando.
 
-Todos os capítulos abriram em emulador. Qualquer bug, é só avisar:
+O começo de cada capítulo abriu em emulador; nenhum dos três modos foi jogado até o
+fim. Qualquer bug, é só avisar:
 [abra uma issue](../../issues) dizendo onde foi e, se
 puder, com um print.
 

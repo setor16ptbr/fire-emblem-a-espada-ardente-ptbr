@@ -1,5 +1,20 @@
 # Histórico de versões
 
+## v0.9.20 (31/12/2026)
+
+209 mensagens corrigidas.
+
+- 45 falas de batalha passavam da borda do balão. Agora cabem.
+- Uma fala do Athos estava com o texto de outra cena.
+- Falas que fugiam do sentido do japonês foram refeitas, entre elas as de Lyn,
+  Eliwood, Hector, Sain, Nergal e Oswin.
+- Textos cortados ou encostados em outras telas: aviso de envio ao transporte,
+  placas de lugar, nomes nas cenas ilustradas, tutoriais, títulos de capítulo e
+  o registro de turnos do fim do jogo.
+- Na tela do transporte: "Mover", "Deixar" e "Itens". Na do estrategista: "Homem"
+  e "Mulher".
+- As placas agora dizem "Ilha de Valor" e "Palácio Afastado", como nas falas.
+
 ## v0.9.19 (26/12/2026)
 
 - Nomes iguais aos das outras traduções de Fire Emblem do Setor 16: "Dragão
@@ -33,6 +48,7 @@
 - Todo o texto do jogo em português: os modos da Lyn, do Eliwood e do Hector,
   conversas de apoio, finais, tutoriais, menus, itens, classes, descrições,
   janelas de ajuda e mensagens de batalha.
-- Texto conferido contra o japonês e o inglês.
+- Texto comparado com o japonês e o inglês; o que só existe na versão americana
+  veio do inglês.
 - Gráficos com texto traduzidos e legendas da abertura em português.
 - Fonte com acentos, também nas maiúsculas.

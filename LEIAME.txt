@@ -14,8 +14,8 @@
                        FIRE EMBLEM: A ESPADA ARDENTE
                         Fire Emblem: The Blazing Blade
                     tradução para o português do Brasil
-                              versão 0.9.19
-                         26 de dezembro de 2026
+                              versão 0.9.20
+                         31 de dezembro de 2026
 
 ================================================================================
  ÍNDICE
@@ -69,7 +69,7 @@
   A fonte do jogo ganhou acentos e cedilha, também em maiúsculas.
 
   A tradução é nova, feita do zero, sobre a versão americana. O texto
-  foi conferido contra o roteiro japonês e o inglês; o que só existe na
+  foi comparado com o roteiro japonês e o inglês; o que só existe na
   versão americana veio do inglês. Nenhum texto, fonte ou gráfico de
   traduções anteriores foi usado.
 
@@ -96,7 +96,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem (USA, Australia) [PT-BR v0.9.19] (Setor 16).bps
+  Arquivo: Fire Emblem (USA, Australia) [PT-BR v0.9.20] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -107,8 +107,8 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 33.554.432 bytes
-      CRC32   : 8737FEBF
-      SHA-1   : 6f9f71ea84cc7fd81a926eb0fe6cd8c1ea0e6c7c
+      CRC32   : 21956280
+      SHA-1   : 7af2fb1ede14289fbad4e59a06f6ddce693ee349
 
   Abra a ROM no emulador. A tela-título deve mostrar "A Espada Ardente" e,
   embaixo, "Tradução: Setor 16".
@@ -207,8 +207,9 @@
     conteúdo novo ocupa menos de 1 MB.
   - Os acentos usam códigos livres da tabela de caracteres, com letras
     novas nas fontes.
-  - Um programa confere a largura de cada linha contra o espaço da tela em
-    que ela aparece.
+  - Um programa confere a largura das linhas nas telas que já medimos:
+    diálogos, batalha, menus, placas, loja e avisos. O que ele não cobre
+    só foi visto em parte, no emulador.
 
 ================================================================================
  8. USO DE INTELIGÊNCIA ARTIFICIAL
@@ -259,6 +260,20 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v0.9.20 (31/12/2026)
+    - 209 mensagens corrigidas.
+    - 45 falas de batalha passavam da borda do balão. Agora cabem.
+    - Uma fala do Athos estava com o texto de outra cena.
+    - Falas que fugiam do sentido do japonês foram refeitas, entre elas as
+      de Lyn, Eliwood, Hector, Sain, Nergal e Oswin.
+    - Textos cortados ou encostados em outras telas: aviso de envio ao
+      transporte, placas de lugar, nomes nas cenas ilustradas, tutoriais,
+      títulos de capítulo e o registro de turnos do fim do jogo.
+    - Na tela do transporte: "Mover", "Deixar" e "Itens". Na do
+      estrategista: "Homem" e "Mulher".
+    - As placas agora dizem "Ilha de Valor" e "Palácio Afastado", como nas
+      falas.
 
   v0.9.19 (26/12/2026)
     - Nomes iguais aos das outras traduções de Fire Emblem do Setor 16:
