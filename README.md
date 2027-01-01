@@ -55,7 +55,7 @@ Você precisa da ROM americana **Fire Emblem (USA, Australia)**, sem nenhum patc
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 16.777.216 bytes) | `2A524221` | `c735fdbb9e8abe19e0c6a44708df19acc962e204` |
-| Traduzida v0.9.20 (33.554.432 bytes) | `21956280` | `7af2fb1ede14289fbad4e59a06f6ddce693ee349` |
+| Traduzida v1.0 (33.554.432 bytes) | `EACE1FA8` | `8f18d4b1eb67f99e35c364d63ceafd37a881a29b` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. As ROMs europeia e japonesa **não** servem. O passo a

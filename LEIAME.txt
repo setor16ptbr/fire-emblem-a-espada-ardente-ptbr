@@ -14,8 +14,8 @@
                        FIRE EMBLEM: A ESPADA ARDENTE
                         Fire Emblem: The Blazing Blade
                     tradução para o português do Brasil
-                              versão 0.9.20
-                         31 de dezembro de 2026
+                              versão 1.0
+                         1 de janeiro de 2027
 
 ================================================================================
  ÍNDICE
@@ -96,7 +96,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem (USA, Australia) [PT-BR v0.9.20] (Setor 16).bps
+  Arquivo: Fire Emblem (USA, Australia) [PT-BR v1.0] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -107,8 +107,8 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 33.554.432 bytes
-      CRC32   : 21956280
-      SHA-1   : 7af2fb1ede14289fbad4e59a06f6ddce693ee349
+      CRC32   : EACE1FA8
+      SHA-1   : 8f18d4b1eb67f99e35c364d63ceafd37a881a29b
 
   Abra a ROM no emulador. A tela-título deve mostrar "A Espada Ardente" e,
   embaixo, "Tradução: Setor 16".
@@ -142,6 +142,8 @@
                             Durandal. O Ocidente perdeu esse subtítulo. A
                             plaquinha da tela-título é a japonesa, que estava
                             sem uso na ROM americana.
+    ファイアーエムブレム .. Emblema de Fogo, o objeto da história. O nome da série
+                            continua Fire Emblem.
     黒い牙 ................ Presa Negra
     竜の門 ................ Portão do Dragão
     人竜戦役 .............. Guerra dos Dragões
@@ -261,6 +263,15 @@
  10. HISTÓRICO DE VERSÕES
 ================================================================================
 
+  v1.0 (01/01/2027)
+    - 55 trocas de texto. Os gráficos são os mesmos.
+    - O objeto da história agora se chama "Emblema de Fogo". "Fire
+      Emblem" continua no nome da série, dos jogos e da música tema.
+    - Cargos, títulos e casas nobres com a mesma grafia: "general
+      Marcus", "príncipe Zephiel", "Casa de Pherae".
+    - Tratamento acertado em conversas de Nino e Erk, Florina e Lyn e Nils
+      e Lyn.
+
   v0.9.20 (31/12/2026)
     - 209 mensagens corrigidas.
     - 45 falas de batalha passavam da borda do balão. Agora cabem.
@@ -317,5 +328,5 @@
   LEIAME. Não venda.
 
 ================================================================================
-                              Setor 16 · 2026
+                              Setor 16 · 2027
 ================================================================================
